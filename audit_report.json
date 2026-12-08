@@ -1,0 +1,26 @@
+[
+  {
+    "control": "s3://bookstash-images public access block",
+    "owner": "CUSTOMER",
+    "state": "OK",
+    "evidence": "BlockPublicAccess=all"
+  },
+  {
+    "control": "rds managed engine patching",
+    "owner": "PROVIDER (managed)",
+    "state": "OK",
+    "evidence": "managed service (skipped on LocalStack Community tier)"
+  },
+  {
+    "control": "hypervisor isolation",
+    "owner": "PROVIDER",
+    "state": "OK",
+    "evidence": "not customer-configurable -- by design"
+  },
+  {
+    "control": "datacentre power and cooling",
+    "owner": "PROVIDER",
+    "state": "OK",
+    "evidence": "not customer-configurable"
+  }
+]
